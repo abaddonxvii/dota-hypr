@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "name": "Dota Hypr",
+    "description": "Набор пользовательских настроек рабочего стола и терминала. Входом служат отдельные файлы конфигурации, а не единая сборка приложения."
+  },
+  "snapshot": {
+    "source_commit": "8171151e4ec6c59605c0c00e1b65efb27d4b13a8",
+    "source_branch": "main",
+    "handover_branch": "codex/work-ai-context",
+    "date": "2026-12-20"
+  },
+  "technology_stack": [
+    "Hyprland",
+    "Waybar",
+    "Lua",
+    "Kitty",
+    "Rofi",
+    "Neovim",
+    "Zsh"
+  ],
+  "entry_points": [
+    "dot_config/hypr/hyprland.lua",
+    "dot_config/waybar/config.jsonc",
+    "dot_config/waybar/style.css",
+    "dot_config/kitty/kitty.conf",
+    "dot_config/rofi",
+    "dot_config/nvim/init.lua",
+    "dot_config/fastfetch",
+    "dot_zshrc"
+  ],
+  "project_memory": {
+    "entry_point": "docs/ai/AI_START_HERE.md",
+    "session_handoff": "docs/ai/AI_SESSION_HANDOFF.md",
+    "verified_decisions": "docs/ai/AI_MEMORY.md",
+    "workflows": "docs/ai/AI_WORKFLOWS.md",
+    "bootstrap": "docs/ai/AI_BOOTSTRAP_PROMPT.md"
+  },
+  "suggested_checks": [
+    "git diff --check",
+    "git ls-files dot_config/hypr dot_config/waybar"
+  ],
+  "runtime_verified": false,
+  "constraints": [
+    "Не выполняй содержимое dot_zshrc, скрипты автозапуска или команды панели при приёмке. Не перезапускай активную графическую сессию."
+  ],
+  "next_step": "Выбери один компонент и сравни файлы в отдельном каталоге с настройками целевой машины. Подготовь резервную копию и способ возврата до применения."
+}
